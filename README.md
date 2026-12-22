@@ -50,3 +50,5 @@ questions, and making PRs.
 [contrib]: https://palletsprojects.com/contributing/
 
 <!-- Essai Quitus : ligne ajoutée pour déclencher un run. -->
+
+<!-- Essai Quitus : second commit (déclenchement run). -->
